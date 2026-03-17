@@ -82,30 +82,6 @@ const ahsan = {
 
 ---
 
-### 🛍️ Vegas Loop — E-Commerce Platform
-> Premium fashion brand store with AI chatbot & full admin panel.
-
-**Stack:** React · Vite · Supabase · Three.js · GSAP · Lenis · Gemini API
-
-- 🤖 Gemini AI-powered shopping assistant
-- 🛒 Full checkout with Cash on Delivery
-- 🧾 jsPDF order confirmations
-- 🔑 Complete admin panel for product & order management
-
----
-
-### 💬 WhatsApp Web Clone
-> Real-time full-stack messaging app — production-ready.
-
-**Stack:** React 19 · Vite 6 · Node.js · Socket.io · MongoDB · Cloudinary · JWT · Zustand
-
-- ⚡ Real-time messaging via Socket.io
-- 📷 Image upload with Cloudinary
-- 🔐 JWT authentication system
-- 👤 User presence & read receipts
-
----
-
 ## 🧰 Tech Stack
 
 <div align="center">
