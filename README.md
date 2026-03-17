@@ -21,11 +21,11 @@ const ahsan = {
   location: "Karachi, Pakistan 🇵🇰",
   role: "Full-Stack Developer & Co-Founder",
   companies: ["JUFF STACK", "Transformix"],
-  focus: ["Web Apps", "Agency OS", "SaaS Tools", "Browser Utilities"],
+  focus: ["Web Apps", "Agency OS", "SaaS Tools", "Healthcare Tech"],
   currentlyBuilding: "Nexus Agency OS — Role-based agency management platform",
   stack: {
     frontend: ["React 18", "Vite", "Framer Motion", "GSAP", "Three.js", "Tailwind CSS"],
-    backend:  ["Node.js", "Express", "Supabase", "PostgreSQL"],
+    backend:  ["Node.js", "Express", "Supabase", "PostgreSQL", "MongoDB"],
     state:    ["Zustand", "React Query"],
     tools:    ["Git", "Figma", "Vercel", "Hostinger"],
   },
@@ -37,42 +37,50 @@ const ahsan = {
 
 ## 🏗️ Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-
 ### 🧠 Nexus Agency OS
 > Role-based agency management platform built for teams that move fast.
 
 **Stack:** React 18 · Vite · Supabase · Zustand · Framer Motion · GSAP · Recharts
 
 - 🔐 Multi-role auth system (Admin / PM / Dev / Client)
-- 📊 Real-time dashboards with Recharts
-- ⚡ Optimistic UI + skeleton loading
-- 🎞️ GSAP-powered page transitions
+- 📊 Real-time dashboards & analytics with Recharts
+- ⚡ Optimistic UI + skeleton loading states
+- 🎞️ GSAP-powered transitions & animations
 
-[![Repo](https://img.shields.io/badge/GitHub-NexusOS-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689/NexusOS)
+[![Live Preview](https://img.shields.io/badge/🔗_Live_Preview-nexus--os--two.vercel.app-00C896?style=for-the-badge)](https://nexus-os-two.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-NexusOS-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689/NexusOS)
 
-</td>
-<td width="50%">
+---
+
+### 🏥 MedVocates RCM
+> Healthcare billing & virtual assistance platform for medical practices.
+
+**Stack:** React · Vite · Tailwind CSS · Supabase · Hostinger
+
+- 💼 Full RCM (Revenue Cycle Management) service showcase
+- 🌗 Light/Dark theme with polished color system
+- 📱 Fully responsive across all devices
+- 🚀 Production deployed on custom domain
+
+[![Live Preview](https://img.shields.io/badge/🔗_Live_Preview-medvocatercm.com-00C896?style=for-the-badge)](https://medvocatercm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Medvocates--RCM-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689/Medvocates-RCM)
+
+---
 
 ### 🛠️ Transformix
-> Browser-based file & design toolkit — no installs, just tools.
+> Browser-based file & design toolkit — no installs, no accounts, just tools.
 
 **Stack:** React · Vite · Node.js · Vercel
 
 - 🗜️ Image Compressor
-- 📱 QR Code Generator  
+- 📱 QR Code Generator
 - 🎨 Color Palette Generator
 - 📱 Fully responsive + SEO optimized
 
-[![Live](https://img.shields.io/badge/Live-transformix.vercel.app-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://transformix-three.vercel.app)
-[![Repo](https://img.shields.io/badge/GitHub-transformix-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689/transformix)
+[![Live Preview](https://img.shields.io/badge/🔗_Live_Preview-transformix.vercel.app-00C896?style=for-the-badge)](https://transformix-three.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-transformix-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689/transformix)
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+---
 
 ### 🛍️ Vegas Loop — E-Commerce Platform
 > Premium fashion brand store with AI chatbot & full admin panel.
@@ -82,24 +90,19 @@ const ahsan = {
 - 🤖 Gemini AI-powered shopping assistant
 - 🛒 Full checkout with Cash on Delivery
 - 🧾 jsPDF order confirmations
-- 🔑 Admin panel for product management
+- 🔑 Complete admin panel for product & order management
 
-</td>
-<td width="50%">
+---
 
 ### 💬 WhatsApp Web Clone
-> Real-time messaging app — full-featured & production-ready.
+> Real-time full-stack messaging app — production-ready.
 
 **Stack:** React 19 · Vite 6 · Node.js · Socket.io · MongoDB · Cloudinary · JWT · Zustand
 
 - ⚡ Real-time messaging via Socket.io
 - 📷 Image upload with Cloudinary
-- 🔐 JWT authentication
+- 🔐 JWT authentication system
 - 👤 User presence & read receipts
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -156,7 +159,9 @@ const ahsan = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Ahsan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahsan-67646a290/)
 [![GitHub](https://img.shields.io/badge/GitHub-Ahsan7689-F5C518?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Ahsan7689)
-[![Transformix](https://img.shields.io/badge/Live_Project-Transformix-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://transformix-three.vercel.app)
+[![Nexus OS](https://img.shields.io/badge/Live-Nexus_Agency_OS-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-os-two.vercel.app/)
+[![MedVocates](https://img.shields.io/badge/Live-MedVocates_RCM-FF6B35?style=for-the-badge&logo=vercel&logoColor=white)](https://medvocatercm.com/)
+[![Transformix](https://img.shields.io/badge/Live-Transformix-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://transformix-three.vercel.app)
 
 </div>
 
